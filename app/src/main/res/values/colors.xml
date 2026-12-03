@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- WIM 100 Brand Palette -->
+    <color name="wim_primary">#D01890</color>
+    <color name="wim_primary_container">#FFD6F0</color>
+    <color name="wim_on_primary">#FFFFFF</color>
+    <color name="wim_on_primary_container">#8B006A</color>
+    <color name="wim_secondary">#00796B</color>
+    <color name="wim_tertiary">#6E45C7</color>
+    <color name="wim_background">#FFF3F9</color>
+    <color name="wim_surface">#FFFFFF</color>
+    <color name="wim_on_surface">#22101B</color>
+    <color name="wim_surface_variant">#F6E1EF</color>
+    <color name="wim_error">#B3261E</color>
+    <color name="ic_launcher_background">#FFFFFF</color>
+</resources>
